@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/a6.intruder.glb"
+  },
+  {
+    "id": 2,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/A7.glb"
+  },
+  {
+    "id": 3,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/A10.glb"
+  },
+  {
+    "id": 4,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/A12.glb"
+  },
+  {
+    "id": 5,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su24.glb"
+  },
+  {
+    "id": 6,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su25.glb"
+  },
+  {
+    "id": 7,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Bronco.glb"
+  },
+  {
+    "id": 8,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f2.mp3"
+  },
+  {
+    "id": 9,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f4.mp3"
+  },
+  {
+    "id": 10,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f5.mp3"
+  },
+  {
+    "id": 11,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f8.mp3"
+  },
+  {
+    "id": 12,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f14.mp3"
+  },
+  {
+    "id": 13,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f15.mp3"
+  },
+  {
+    "id": 14,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f16.mp3"
+  },
+  {
+    "id": 15,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f20.mp3"
+  },
+  {
+    "id": 16,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f100.mp3"
+  },
+  {
+    "id": 17,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f105.mp3"
+  },
+  {
+    "id": 18,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f111.mp3"
+  },
+  {
+    "id": 19,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/f117.mp3"
+  },
+  {
+    "id": 20,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig19.mp3"
+  },
+  {
+    "id": 21,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig21.mp3"
+  },
+  {
+    "id": 22,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig25.mp3"
+  },
+  {
+    "id": 23,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig29.mp3"
+  },
+  {
+    "id": 24,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig31.mp3"
+  },
+  {
+    "id": 25,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/su35.mp3"
+  },
+  {
+    "id": 26,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mirageiii.mp3"
+  },
+  {
+    "id": 27,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/B1.glb"
+  },
+  {
+    "id": 28,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/B2.glb"
+  },
+  {
+    "id": 29,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/B52.glb"
+  },
+  {
+    "id": 30,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/tu95.glb"
+  },
+  {
+    "id": 31,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/tu160.glb"
+  },
+  {
+    "id": 32,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/AC-130.glb"
+  },
+  {
+    "id": 33,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Antonov-26.glb"
+  },
+  {
+    "id": 34,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/C17-optimized.glb"
+  },
+  {
+    "id": 35,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/AV-8.glb"
+  },
+  {
+    "id": 36,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/F18.glb"
+  },
+  {
+    "id": 37,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/A4-optimized.glb"
+  },
+  {
+    "id": 38,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/rafale.glb"
+  },
+  {
+    "id": 39,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/saab37.glb"
+  },
+  {
+    "id": 40,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/JAS39.glb"
+  },
+  {
+    "id": 41,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/tornado.glb"
+  },
+  {
+    "id": 42,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/typhoon.glb"
+  },
+  {
+    "id": 43,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/YF-17.glb"
+  },
+  {
+    "id": 44,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su33.glb"
+  },
+  {
+    "id": 45,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su34.glb"
+  },
+  {
+    "id": 46,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su37.glb"
+  },
+  {
+    "id": 47,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mig23.glb"
+  },
+  {
+    "id": 48,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Mig35.glb"
+  },
+  {
+    "id": 49,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Mirage2000.glb"
+  },
+  {
+    "id": 50,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/ASF.glb"
+  },
+  {
+    "id": 51,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/CFA-44.glb"
+  },
+  {
+    "id": 52,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Su47.glb"
+  },
+  {
+    "id": 53,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/SR71.glb"
+  },
+  {
+    "id": 54,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/RF-15.glb"
+  },
+  {
+    "id": 55,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/F-22.glb"
+  },
+  {
+    "id": 56,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/F35.glb"
+  },
+  {
+    "id": 57,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/Pak-FA.glb"
+  },
+  {
+    "id": 58,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/YF-23.glb"
+  },
+  {
+    "id": 59,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/mq9.glb"
+  },
+  {
+    "id": 60,
+    "modelLink": "https://github.com/mehdiasgari/aircraft-models/releases/download/v1/uav.glb"
+  }
+]
